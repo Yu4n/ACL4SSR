@@ -19,8 +19,8 @@ DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,cloudflareinsights.com
 
 # ===== OpenAI / ChatGPT =====
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-KEYWORD,openai
+DOMAIN-KEYWORD,chatgpt
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,sora.com
