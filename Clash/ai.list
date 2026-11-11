@@ -27,7 +27,7 @@ DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,livekit.cloud
 
 # ===== Anthropic / Claude =====
-DOMAIN-SUFFIX,anthropic.com
+DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,claude
 
 # ===== Google AI（Gemini / NotebookLM）=====
