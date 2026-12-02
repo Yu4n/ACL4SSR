@@ -1,4 +1,3 @@
-DOMAIN-KEYWORD,google
 DOMAIN-KEYWORD,youtube
 DOMAIN-KEYWORD,twitch
 DOMAIN-KEYWORD,github
@@ -24,3 +23,5 @@ DOMAIN-KEYWORD,duyaoss
 IP-CIDR,92.119.126.0/8,no-resolve
 DOMAIN-SUFFIX,amd.com
 DOMAIN-KEYWORD,moomoo
+DOMAIN-KEYWORD,subtitlecat
+DOMAIN-KEYWORD,jsdelivr
