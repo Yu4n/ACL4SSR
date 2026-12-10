@@ -1,11 +1,3 @@
-# IP-CIDR,192.168.0.0/16,no-resolve
-# IP-CIDR,10.0.0.0/8,no-resolve
-# IP-CIDR,172.16.0.0/12,no-resolve
-# IP-CIDR,127.0.0.0/8,no-resolve
-# DOMAIN-KEYWORD,dl-a10b
-DOMAIN-SUFFIX,xhdev.xyz
+
 DOMAIN-SUFFIX,qq.com
 DOMAIN-KEYWORD,msftconnect
-DOMAIN-SUFFIX,suitechsui.io
-DOMAIN-KEYWORD,steam
-DOMAIN-KEYWORD,v2-tun
