@@ -4,7 +4,7 @@ DOMAIN-KEYWORD,api.statsig.com
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,arkoselabs.com
 DOMAIN-SUFFIX,statsigapi.net
-DOMAIN-SUFFIX,cloudflareinsights.com
+DOMAIN-KEYWORD,cloudflare
 
 
 # ===== Anthropic / Claude =====
